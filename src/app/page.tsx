@@ -183,7 +183,7 @@ export default function Home() {
                     <th className="px-4 py-3 text-right cursor-pointer hover:text-accent hidden sm:table-cell" onClick={() => setSortKey("papers")}>
                       {t.papers} {sortKey === "papers" ? "▼" : ""}
                     </th>
-                    <th className="px-4 py-3 w-12">{t.country}</th>
+                    <th className="px-4 py-3 text-right">{t.native_place}</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -209,7 +209,10 @@ export default function Home() {
                       <td className="px-4 py-3 text-right font-mono font-bold text-accent">{r.h_index}</td>
                       <td className="px-4 py-3 text-right font-mono">{formatNumber(r.citations)}</td>
                       <td className="px-4 py-3 text-right font-mono hidden sm:table-cell">{formatNumber(r.papers)}</td>
-                      <td className="px-4 py-3 text-center text-lg">{r.country}</td>
+                      <td className="px-4 py-3 text-right whitespace-nowrap">
+                        <span className="text-sm">{r.country}</span>
+                        <span className="ml-1.5 text-foreground">{lang === "en" ? r.native_province_en : r.native_province_zh}</span>
+                      </td>
                     </tr>
                   ))}
                   {filtered.length === 0 && (
