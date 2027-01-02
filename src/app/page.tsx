@@ -402,8 +402,8 @@ export default function Home() {
           </h2>
           <p className="text-sm text-muted leading-relaxed mb-5">
             {lang === "zh"
-              ? "经过 30 天 180 轮实测 83 款在线工具，但是闭源工具依然锁死利润，所以第 1 步是把收银台收归自有：我们打包交付 83 个 MCP/x402 接口、81 套自托管源码包（$59 对比 $1,739，立省 $1,680）与 18 万字《现实主权》数字版（¥99 / $29），利润 100% 归你。"
-              : "After 30 days testing 83 live tools across 180 runs, however, step 1 is owning checkout: we open-sourced all 83 MCP/x402 APIs and bundled 81 self-hosted kits ($59 vs $1,739, save $1,680) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours."}
+              ? "经过 30 天 180 轮实测 131 款在线工具，但是闭源工具依然锁死利润，所以第 1 步是把收银台收归自有：我们打包交付 131 个 MCP/x402 接口、129 套自托管源码包（$59 对比 $2,651，立省 $2,592）与 18 万字《现实主权》数字版（¥99 / $29），利润 100% 归你。"
+              : "After 30 days testing 131 live tools across 180 runs, however, step 1 is owning checkout: we open-sourced all 131 MCP/x402 APIs and bundled 129 self-hosted kits ($59 vs $2,651, save $2,592) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours."}
           </p>
           <div className="grid sm:grid-cols-2 gap-4 mb-4">
             <a href="https://psyverse.fun/pay?src=china-idc-ranking&sku=master" target="_blank" rel="noopener noreferrer" className="block rounded-lg border border-border p-4 hover:border-accent transition-colors">
@@ -411,12 +411,13 @@ export default function Home() {
               <div className="text-base font-semibold mt-1">{lang === "zh" ? "《现实主权》五卷本数字自贩机 →" : "Reality Sovereignty Digital Edition →"}</div>
             </a>
             <a href="https://psyverse.fun/pay?src=china-idc-ranking&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="block rounded-lg border border-border p-4 hover:border-accent transition-colors">
-              <div className="font-mono text-[10px] uppercase tracking-wider text-accent">{lang === "zh" ? "生产源码合辑 · $59 对比 $1,739（省 $1,680）" : "PRODUCTION BUNDLE · $59 VS $1,739 (SAVE $1,680)"}</div>
-              <div className="text-base font-semibold mt-1">{lang === "zh" ? "Sovereign AI Hub（83 工具 · 81 源码包）→" : "Sovereign AI Hub (83 Tools · 81 Kits) →"}</div>
+              <div className="font-mono text-[10px] uppercase tracking-wider text-accent">{lang === "zh" ? "生产源码合辑 · $59 对比 $2,651（省 $2,592）" : "PRODUCTION BUNDLE · $59 VS $2,651 (SAVE $2,592)"}</div>
+              <div className="text-base font-semibold mt-1">{lang === "zh" ? "Sovereign AI Hub（131 工具 · 129 源码包）→" : "Sovereign AI Hub (131 Tools · 129 Kits) →"}</div>
             </a>
           </div>
           <div className="flex flex-wrap gap-5 font-mono text-xs text-muted">
-            <a href="https://sovereign-ai.psyverse.fun/?src=china-idc-ranking" target="_blank" rel="noopener noreferrer" className="hover:text-accent">{lang === "zh" ? "83 款在线 MCP/x402 工具 ↗" : "83 Live MCP/x402 Tools ↗"}</a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=china-idc-ranking" target="_blank" rel="noopener noreferrer" className="hover:text-accent">{lang === "zh" ? "131 款在线 MCP/x402 工具 ↗" : "131 Live MCP/x402 Tools ↗"}</a>
+            <a href="https://sovereign-ai.psyverse.fun/?tier=starter&src=china-idc-ranking#bundle-checkout" target="_blank" rel="noopener noreferrer" className="underline decoration-current/40 hover:opacity-100">{lang === "zh" ? "$9 核心 5 件套体验包 ↗" : "$9 Top-5 Starter Pack ↗"}</a>
             <a href="https://ai-for-money.psyverse.fun/?src=china-idc-ranking" target="_blank" rel="noopener noreferrer" className="hover:text-accent">{lang === "zh" ? "AI 搞钱实战配方库 ↗" : "AI for Money Playbooks ↗"}</a>
             <a href="https://psyverse.fun/payment?src=china-idc-ranking" target="_blank" rel="noopener noreferrer" className="hover:text-accent">{lang === "zh" ? "官方收款通道（微信 · 支付宝 · USDC · PayPal）↗" : "Official Settlement (WeChat · Alipay · USDC · PayPal) ↗"}</a>
           </div>
